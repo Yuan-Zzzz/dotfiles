@@ -1,0 +1,4 @@
+# 复制到 ~/.zshrc.local 并填入你的私密配置
+# cp home/.zshrc.local.example ~/.zshrc.local
+
+# export WEREAD_API_KEY="your-api-key-here"
